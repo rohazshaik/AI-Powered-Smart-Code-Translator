@@ -1,0 +1,119 @@
+.empty-state {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 14px;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.empty-state span {
+  color: #fff;
+  font-weight: 600;
+  margin: 0 4px;
+}
+
+.output-code {
+  height: 100%;
+}
+
+.complexity-cards {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+}
+
+.info-card {
+  background: linear-gradient(135deg, rgba(30, 30, 30, 0.6), rgba(25, 25, 25, 0.4));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 22px 24px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+  background: linear-gradient(135deg, rgba(30, 30, 30, 0.8), rgba(25, 25, 25, 0.6));
+}
+
+.info-card h4 {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #999;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.info-card .badge {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 12px;
+}
+
+.info-card p {
+  font-size: 13px;
+  color: #bbb;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.optimize-output {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.optimize-code {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.suggestions-box {
+  padding: 20px 24px;
+  background: linear-gradient(135deg, rgba(30, 30, 30, 0.6), rgba(25, 25, 25, 0.4));
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  max-height: 180px;
+  overflow-y: auto;
+  backdrop-filter: blur(10px);
+}
+
+.suggestions-box h4 {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #999;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.suggestions-box p {
+  font-size: 13px;
+  color: #ccc;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  font-weight: 400;
+}
+
+.explain-output {
+  padding: 28px;
+  overflow-y: auto;
+  height: 100%;
+}
+
+.explain-output p {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  font-weight: 400;
+}
+}
